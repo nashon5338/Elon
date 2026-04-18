@@ -1,0 +1,210 @@
+html {
+    scroll-behavior: smooth;
+}
+body {
+    background-color: black;
+    color: white;
+    padding: 0;
+    margin: 0;
+}
+.header {
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-right: 20px;
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+    margin-top: 0;
+    top: 0;
+    border-bottom: solid white 3px;
+}
+.header:hover {
+    background-color: aliceblue;
+    color: black;
+}
+.Title span {
+    color: rgb(50, 43, 43);
+    font-weight: bold;
+    font-style: italic;
+}
+.nav a {
+    color: black;
+    font-size: 25px;
+    background-color: azure;
+    margin: 10px;
+    border-radius: 5px;
+    padding-right: 10px;
+}
+.nav a:hover {
+    background-color: black;
+    color: azure;
+}
+.home {
+    margin-top: 90px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: rgb(66, 65, 65);
+    border-radius: 10px;
+    border: inset 10px rgb(0, 90, 128);
+    top: 0;
+
+}
+.home-text h1 {
+    text-align: center;
+    align-items: center;
+    color: rgb(111, 221, 219);
+    font-size: 42px;
+    font-family:cursive;
+}
+.home-text p {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 32px;
+    padding-left: 50px;
+    color: azure;
+    width: 60%;
+    margin-left: 200px;
+}
+
+.image img {
+    width: 350px;
+    height: auto;
+    border-radius: 10px;
+    border:solid black 5px;
+    align-items: end;
+}
+.biography {
+    background-color: rgb(48, 47, 47);
+    font-size: 32px;
+    font-family: 'Times New Roman', Times, serif;
+    
+}
+.bio {
+    display: flex;
+    justify-content: space-between;
+}
+.biography h1 {
+    text-align: center;
+    color: rgb(9, 29, 50);
+    margin-right: 150px;
+}
+.bio-image img {
+    width: 400px;
+    height: 480px;
+    border: inset 10px lightcyan;
+    border-radius: 10px;
+
+}
+.bio-image a {
+    color: aliceblue;
+    background-color: black;
+    border-radius: 5px;
+    font-size: 22px;
+    text-align: center;
+    margin-left: 200px;
+}
+.bio-image a:hover {
+    color: black;
+    background-color: aliceblue;
+    transition: ease;
+}
+
+.bio-text {
+    margin-left: 250px;
+    color: aliceblue;
+    font-size: 28px;
+}
+
+.achievements {
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-evenly;
+    padding-left: 20px;
+    margin-bottom: 100px;
+}
+.ach-text {
+    font-size: 21px;
+    margin-left: 280px;
+    color: aliceblue;
+}
+.ach-text h1 {
+    color: rgb(0, 255, 229);
+    font-size: 48px;
+}
+.ach-text a {
+    font-size: 25px;
+    color: aliceblue;
+    background-color: rgb(57, 57, 57);
+    border-radius: 5px;
+    margin-top: 50px;
+}
+.ach-text a:hover {
+    background-color: azure;
+    color: black;
+}
+
+.ach-image img {
+    width: 400px;
+    height: 500px;
+    border: inset 10px rgb(205, 225, 227)
+}
+.ach-image img:hover {
+    transform: scale(1.06);
+    transition: ease-in;
+}
+
+.legacy {
+    background-color: rgb(28, 28, 28);
+}
+.legacy h1 {
+    text-align: center;
+    font-family:cursive;
+    font-size: 48px;
+}
+.legacy-text {
+    align-items: center;
+    display: flex;
+    justify-content: space-evenly;
+    font-size: 22px;
+}
+.elon-legacy1 img {
+    width: 400px;
+    height: 480px;
+    border: inset 10px lightcyan;
+    border-radius: 10px;
+}
+.elon-legacy2 img {
+    width: 400px;
+    height: 480px;
+    border: inset 10px lightcyan;
+    border-radius: 10px;
+}
+.elon-legacy3 img {
+    width: 400px;
+    height: 480px;
+    border: inset 10px lightcyan;
+    border-radius: 10px;
+}
+.elon-legacy1:hover {
+    transform: scale(1.08);
+    transition: transform 0.3s ease;
+}
+.elon-legacy2:hover {
+    transform: scale(1.08);
+    transition: transform 0.3s ease;
+}
+.elon-legacy3:hover {
+    transform: scale(1.08);
+    transition: transform 0.3s ease;
+}
+.footer {
+    background-color: rgb(76, 77, 77);
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 32px;
+    border: inset 5px white;
+    border-radius: 10px;
+}
+    
